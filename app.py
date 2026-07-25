@@ -59,7 +59,7 @@ try:
 
   col1, col2 = st.columns(2)
   col1.metric("Kruskal's Stress-1", f"{kruskal_stress_3d:.4f}")
-  col2.metric("RSQ (R² / Variancja)", f"{rsq_3d * 100:.2f}%")
+  col2.metric("RSQ (R²)", f"{rsq_3d * 100:.2f}%")
 
   ids = [str(int(row["ID"])) for _, row in df.iterrows()]
 
